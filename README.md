@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Abhitek Singh. I turn ideas into things people can use.">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img src="header-light.svg" width="100%" alt="Abhitek Singh. I turn ideas into things people can use.">
 </picture>
 
 I love the moment an idea stops being a thought and becomes something you can open and use. Right now I chase that with AI, because there's always something new to figure out.
